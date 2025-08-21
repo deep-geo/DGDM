@@ -1,0 +1,13 @@
+ligand,smiles,score_kcal,pose
+ASPIRIN_mut0,CC(=O)Oc1c(C)cccc1C(=O)O,-5.344,/root/autodl-tmp/dgm_drug/runs/R1_dock/ASPIRIN_mut0_out.pdbqt
+ASPIRIN_mut1,CC(=O)Oc1cc(C)ccc1C(=O)O,-6.002,/root/autodl-tmp/dgm_drug/runs/R1_dock/ASPIRIN_mut1_out.pdbqt
+ASPIRIN_mut2,CC(=O)Oc1ccc(C)cc1C(=O)O,-6.022,/root/autodl-tmp/dgm_drug/runs/R1_dock/ASPIRIN_mut2_out.pdbqt
+LIG4_mut0,CCN(CC)CCOc1ccccc1C,-5.888,/root/autodl-tmp/dgm_drug/runs/R1_dock/LIG4_mut0_out.pdbqt
+LIG4_mut1,CCN(CC)CCOc1cccc(C)c1,-6.02,/root/autodl-tmp/dgm_drug/runs/R1_dock/LIG4_mut1_out.pdbqt
+LIG4_mut2,CCN(CC)CCOc1ccc(C)cc1,-5.525,/root/autodl-tmp/dgm_drug/runs/R1_dock/LIG4_mut2_out.pdbqt
+LIG3_mut0,CCOC(=O)c1ccccc1C,-5.5,/root/autodl-tmp/dgm_drug/runs/R1_dock/LIG3_mut0_out.pdbqt
+LIG3_mut1,CCOC(=O)c1cccc(C)c1,-5.217,/root/autodl-tmp/dgm_drug/runs/R1_dock/LIG3_mut1_out.pdbqt
+LIG3_mut2,CCOC(=O)c1ccc(C)cc1,-5.181,/root/autodl-tmp/dgm_drug/runs/R1_dock/LIG3_mut2_out.pdbqt
+PYRIDINE_mut0,Cc1ccncc1,-4.157,/root/autodl-tmp/dgm_drug/runs/R1_dock/PYRIDINE_mut0_out.pdbqt
+PYRIDINE_mut1,Cc1cccnc1,-4.26,/root/autodl-tmp/dgm_drug/runs/R1_dock/PYRIDINE_mut1_out.pdbqt
+PYRIDINE_mut2,Cc1ccccn1,-4.159,/root/autodl-tmp/dgm_drug/runs/R1_dock/PYRIDINE_mut2_out.pdbqt

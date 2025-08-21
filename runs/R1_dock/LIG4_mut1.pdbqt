@@ -1,0 +1,44 @@
+REMARK  Name = 
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  O_7
+REMARK    3  A    between atoms: O_7  and  C_9
+REMARK    4  A    between atoms: C_9  and  C_10
+REMARK    5  A    between atoms: C_10  and  N_11
+REMARK    6  A    between atoms: N_11  and  C_12
+REMARK    7  A    between atoms: N_11  and  C_13
+REMARK    8  A    between atoms: C_12  and  C_14
+REMARK    9  A    between atoms: C_13  and  C_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1      -1.707   4.467  -0.609  0.00  0.00    +0.000 OA
+ENDROOT
+BRANCH   1   6
+ATOM      2  C   UNL     1      -2.996   2.832  -3.701  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1      -2.796   1.598  -4.526  0.00  0.00    +0.000 C 
+ATOM      4  C   UNL     1      -2.151   3.108  -2.617  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      -4.050   3.706  -3.980  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      -2.397   4.196  -1.768  0.00  0.00    +0.000 A 
+ATOM      7  C   UNL     1      -4.262   4.830  -3.180  0.00  0.00    +0.000 A 
+ATOM      8  C   UNL     1      -3.442   5.066  -2.074  0.00  0.00    +0.000 A 
+ENDBRANCH   1   6
+BRANCH   1   9
+ATOM      9  C   UNL     1      -0.824   3.423  -0.181  0.00  0.00    +0.000 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1      -0.381   3.613   1.282  0.00  0.00    +0.000 C 
+BRANCH  10  11
+ATOM     11  N   UNL     1       0.478   2.504   1.754  0.00  0.00    +0.000 NA
+BRANCH  11  12
+ATOM     12  C   UNL     1       1.724   2.341   0.983  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1       2.665   3.543   0.967  0.00  0.00    +0.000 C 
+ENDBRANCH  11  12
+BRANCH  11  14
+ATOM     14  C   UNL     1       0.755   2.541   3.197  0.00  0.00    +0.000 C 
+ATOM     15  C   UNL     1      -0.481   2.347   4.070  0.00  0.00    +0.000 C 
+ENDBRANCH  11  14
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   1   9
+TORSDOF 6

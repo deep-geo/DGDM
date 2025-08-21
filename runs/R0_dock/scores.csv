@@ -1,0 +1,5 @@
+ligand,score_kcal,pose
+ASPIRIN,-4.752,/root/autodl-tmp/dgm_drug/runs/R0_dock/ASPIRIN_out.pdbqt
+LIG3,-4.374,/root/autodl-tmp/dgm_drug/runs/R0_dock/LIG3_out.pdbqt
+LIG4,-4.541,/root/autodl-tmp/dgm_drug/runs/R0_dock/LIG4_out.pdbqt
+PYRIDINE,-3.428,/root/autodl-tmp/dgm_drug/runs/R0_dock/PYRIDINE_out.pdbqt

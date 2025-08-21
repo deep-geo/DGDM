@@ -1,0 +1,42 @@
+REMARK VINA RESULT:    -5.278      5.488      6.805
+REMARK INTER + INTRA:          -6.865
+REMARK INTER:                  -6.362
+REMARK INTRA:                  -0.503
+REMARK UNBOUND:                -0.507
+REMARK  Name = 
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_8
+REMARK    3  A    between atoms: C_7  and  O_9
+REMARK    4  A    between atoms: C_8  and  O_11
+REMARK    5  A    between atoms: O_9  and  C_12
+REMARK    6  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      19.101  38.566  12.558  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1      19.471  38.656  11.105  0.00  0.00    +0.000 C 
+ATOM      3  C   UNL     1      17.899  39.097  13.032  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      19.970  37.946  13.464  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      17.557  38.994  14.386  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      19.645  37.835  14.830  0.00  0.00    +0.000 A 
+ATOM      7  C   UNL     1      18.419  38.354  15.281  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   8
+ATOM      8  C   UNL     1      20.656  37.164  15.690  0.00  0.00    +0.000 C 
+ATOM      9  O   UNL     1      21.070  36.028  15.521  0.00  0.00    +0.000 OA
+BRANCH   8  10
+ATOM     10  O   UNL     1      21.127  37.901  16.708  0.00  0.00    +0.000 OA
+ATOM     11  H   UNL     1      21.998  38.212  16.385  0.00  0.00    +0.000 HD
+ENDBRANCH   8  10
+ENDBRANCH   6   8
+BRANCH   7  12
+ATOM     12  O   UNL     1      18.084  38.185  16.654  0.00  0.00    +0.000 OA
+BRANCH  12  13
+ATOM     13  C   UNL     1      17.444  37.124  17.297  0.00  0.00    +0.000 C 
+ATOM     14  C   UNL     1      17.528  37.324  18.783  0.00  0.00    +0.000 C 
+ATOM     15  O   UNL     1      16.930  36.150  16.764  0.00  0.00    +0.000 OA
+ENDBRANCH  12  13
+ENDBRANCH   7  12
+TORSDOF 4

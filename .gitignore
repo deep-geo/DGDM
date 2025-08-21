@@ -1,0 +1,39 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Compiled binaries
+*.o
+*.so
+*.exe
+*.dll
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml

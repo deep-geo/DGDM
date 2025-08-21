@@ -1,0 +1,1 @@
+{'r0_median': -4.4575, 'r1_median': -5.422000000000001, 'median_delta': -0.964500000000001, 'pass_rate_pct': 100.0, 'unique_scaffolds': 2, 'accepted': True}

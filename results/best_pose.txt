@@ -1,0 +1,1 @@
+/root/autodl-tmp/dgm_drug/runs/R1_dock/ASPIRIN_mut2_out.pdbqt
